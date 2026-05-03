@@ -1,0 +1,2 @@
+src/main/resources/music/game.wav filter=lfs diff=lfs merge=lfs -text
+src/main/resources/music/menu.wav filter=lfs diff=lfs merge=lfs -text
